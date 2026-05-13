@@ -1,7 +1,13 @@
+import 'package:first_app/user.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const MyApp());
+
+  var user = const User(id: 1, name: 'hoa');
+  user = user.copyWith(id: 2, name: 'giang');
+  print(user.toString());
+  // runApp(const MyApp());
+
 }
 
 class MyApp extends StatelessWidget {
